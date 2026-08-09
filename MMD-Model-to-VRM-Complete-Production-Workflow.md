@@ -1,3 +1,9 @@
+> ## 阅读说明
+>
+> 本文档适用于已具备 Blender 与 Unity 基础操作经验的用户。
+> 内容主要介绍 MMD 模型转换 VRM 的完整制作流程，不会详细讲解软件基础功能。
+> 若为首次接触 Blender、Unity 或 VRM，建议先了解相关基础知识。
+
 # Required Software
 
 ## Software Requirements
