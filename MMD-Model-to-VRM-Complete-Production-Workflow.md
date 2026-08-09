@@ -122,10 +122,9 @@ If no problems are found:
 
 Adjust physics parameters:
 
-- Stiffness
+- Stiffness Force
 - Gravity Power
 - Drag Force
-- Movement Limits
 
 Used for controlling:
 
