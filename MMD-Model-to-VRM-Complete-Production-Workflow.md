@@ -1,12 +1,12 @@
 ## Reading Notice
 
-This document is designed for users with basic knowledge of Blender and Unity.
+> This document is designed for users with basic knowledge of Blender and Unity.
 
-The content focuses on the MMD to VRM production pipeline, including bone optimization, VRM conversion, Spring Bone configuration, and expression setup. Basic software operations will not be covered in detail.
+> The content focuses on the MMD to VRM production pipeline, including bone optimization, VRM conversion, Spring Bone configuration, and expression setup. Basic software operations will not be covered in detail.
 
-Users who are unfamiliar with Blender, Unity, or VRM are recommended to first learn the fundamentals of these tools before proceeding.
+> Users who are unfamiliar with Blender, Unity, or VRM are recommended to first learn the fundamentals of these tools before proceeding.
 
-AI tools can also be used to analyze this document and help users understand the general workflow and the purpose of each step. However, practical operation still requires basic knowledge of Blender and Unity.
+> AI tools can also be used to analyze this document and help users understand the general workflow and the purpose of each step. However, practical operation still requires basic knowledge of Blender and Unity.
 
 # Required Software
 
