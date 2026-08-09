@@ -189,21 +189,17 @@ Example:
 * FCL_MTH_U
 * FCL_MTH_E
 * FCL_MTH_O
-
 * FCL_EYE_Close
+* FCL_MTH_Joy
+* FCL_BRW_Angry
+* FCL_MTH_Sorrow
+* FCL_MTH_Open
 * FCL_EYE_Close_L
 * FCL_EYE_Close_R
-
 * FCL_EYE_LookUp
 * FCL_EYE_LookDown
 * FCL_EYE_LookLeft
 * FCL_EYE_LookRight
-
-* FCL_MTH_Joy
-* FCL_MTH_Sorrow
-* FCL_MTH_Open
-
-* FCL_BRW_Angry
 
 
 Maintain consistent naming to ensure correct VRM expression recognition.
